@@ -2139,6 +2139,15 @@ html.market-panel[data-theme=dark] {
   .panel-shell .panel-navigation a {flex:1 1 auto;justify-content:center;text-align:center;gap:6px}
   .panel-shell .panel-navigation a[data-id=journal] {margin:0}
 }
+@media (min-width:811px) and (max-width:1100px) {
+  .panel-shell .nav.panel-navigation {
+    display:grid;grid-template-columns:repeat(6,minmax(0,1fr)) minmax(122px,1.18fr);
+  }
+  .panel-shell .nav.panel-navigation:has(a[data-id=agenda]:not([hidden])) {
+    grid-template-columns:repeat(5,minmax(0,1fr));
+  }
+  .panel-shell .panel-navigation a {padding-inline:5px}
+}
 @media (min-width:600px) and (max-width:810px) {
   .panel-shell .nav.panel-navigation {display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
   .panel-shell .panel-navigation a {grid-column:auto;padding-inline:4px}
@@ -2154,23 +2163,31 @@ html.market-panel[data-theme=dark] {
   .panel-shell .nav.panel-navigation {display:none}
 }
 
-/* Market Score's alert rows share a panel and use a dot for the signal. */
-.panel-shell .dp-essence-grid {display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+/* Compact insight cards based on the Market Score summary blocks. */
+.panel-shell .dp-essence-grid {
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;
+}
 .panel-shell .dp-essence-item,
 .panel-shell .dp-essence-item.adverse {
-  position:relative;min-width:0;
-  padding:11px 0 11px 17px;border:0;border-top:1px solid var(--fine);
-  border-radius:0;background:transparent;
+  min-width:0;padding:14px 15px;
+  border:1px solid var(--fine);border-radius:14px;background:var(--surface);
 }
-.panel-shell .dp-essence-item::before {
-  content:'';position:absolute;left:0;top:16px;width:7px;height:7px;
-  border-radius:50%;background:var(--dp-brand);
-}
-.panel-shell .dp-essence-item.adverse::before {background:var(--dp-risk)}
 .panel-shell .dp-essence-item span {
-  margin-bottom:3px;font-size:.78rem;letter-spacing:normal;text-transform:none;
+  display:inline-flex;align-items:center;gap:6px;max-width:100%;
+  margin-bottom:9px;padding:3px 8px;border-radius:999px;
+  background:var(--panel2);color:var(--ink-soft);
+  font-size:.76rem;line-height:1.3;letter-spacing:normal;text-transform:none;
 }
-.panel-shell .dp-essence-item:last-child {padding-bottom:0}
+.panel-shell .dp-essence-item.adverse span {
+  background:var(--dp-risk-bg);color:var(--dp-risk);
+}
+.panel-shell .dp-essence-item.adverse span::before {
+  content:'';width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:currentColor;
+}
+.panel-shell .dp-essence-item b {text-wrap:pretty}
+@media (max-width:540px) {
+  .panel-shell .dp-essence-grid {grid-template-columns:minmax(0,1fr);gap:8px}
+}
 
 .topbar .tb-search {
   width:clamp(124px,18vw,218px);min-height:44px;flex:0 1 auto;
