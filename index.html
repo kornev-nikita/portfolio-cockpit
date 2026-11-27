@@ -1660,31 +1660,12 @@ html.market-panel[data-theme=dark] {
   background:var(--surface);border-bottom:1px solid var(--line);backdrop-filter:none;
 }
 .market-panel .topbar-in {max-width:1550px;height:66px;margin-inline:auto;gap:12px;padding-inline:34px}
-.market-panel .topbar :is(button,input),.market-panel .topbar .tb-search {
-  border-radius:12px;min-height:44px;
-}
-.market-panel .topbar .tb-search {
-  width:clamp(112px,18vw,218px);background:var(--panel2);border-color:transparent;
-}
 .market-panel .panel-shell {
   grid-template-columns:172px minmax(0,1fr);column-gap:26px;
   max-width:1550px;padding:26px 34px 0;
 }
 .market-panel .panel-shell main {width:100%;max-width:none;min-width:0;margin:0;padding:0 0 3rem}
-.market-panel .panel-shell .nav {
-  position:sticky;top:88px;min-width:0;min-height:calc(100vh - 112px);
-  align-content:start;padding:12px;gap:2px;border-radius:22px;background:var(--panel2);
-}
-.market-panel .panel-shell .nav a {
-  display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 9px;
-  font-size:.82rem;line-height:1.3;color:var(--ink-soft);border-radius:10px;
-}
-.market-panel .panel-shell .nav a[hidden] {display:none}
-.market-panel .panel-shell .nav a.active {color:var(--brand);background:var(--selection-bg);font-weight:630}
-.market-panel .panel-shell .nav a:not(.active):hover {background:var(--surface)}
-.market-panel .ms-nav-icon {display:inline-flex;flex:0 0 15px;width:15px;height:15px}
-.market-panel .ms-nav-icon svg {width:15px;height:15px}
-.market-panel .panel-shell .nav a[data-id=journal] {font-weight:inherit}
+
 .market-panel .panel-shell .head {
   min-height:0;align-items:center;gap:18px;margin-bottom:18px;
 }
@@ -1722,7 +1703,7 @@ html.market-panel[data-theme=dark] {
 
 .ms-overview {min-width:0}
 .ms-overview-top {
-  display:grid;grid-template-columns:minmax(175px,.89fr) minmax(220px,1.13fr) minmax(242px,1.22fr);
+  display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);
   align-items:stretch;gap:var(--ms-gap);
 }
 .ms-hero {
@@ -1743,7 +1724,7 @@ html.market-panel[data-theme=dark] {
 }
 .ms-ticks .is-filled::before {opacity:.92}
 .ms-gauge-reading {display:grid;place-items:center;gap:5px;padding-top:4px}
-.ms-gauge-reading strong {font-size:clamp(42px,5.3vw,64px);font-weight:490;letter-spacing:-.045em;line-height:1}
+.ms-gauge-reading strong {font-size:clamp(38px,4.5vw,54px);font-weight:490;letter-spacing:-.045em;line-height:1}
 .ms-gauge-reading span {font-size:.86rem;color:#f4edff}
 .ms-hero .ms-hero-link {
   display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;
@@ -1768,23 +1749,23 @@ html.market-panel[data-theme=dark] {
 .ms-metric-copy b {font-size:.87rem;line-height:1.24;font-weight:590;overflow-wrap:anywhere}
 .ms-metric-copy small {font-size:.74rem;line-height:1.3;color:var(--muted)}
 .ms-metric:hover {border-color:var(--fine)}
-.market-panel .ms-overview-top .overview-queue {
+.market-panel .ms-overview-side .overview-queue {
   display:flex;flex-direction:column;min-width:0;padding:16px 16px 12px;
   border-radius:var(--ms-hero-radius);box-shadow:none;gap:0;
 }
-.market-panel .ms-overview-top .overview-queue h2 {font-size:1.16rem}
-.market-panel .ms-overview-top .overview-queue-row {
+.market-panel .ms-overview-side .overview-queue h2 {font-size:1.16rem}
+.market-panel .ms-overview-side .overview-queue-row {
   min-height:56px;gap:8px;padding:9px 2px 9px 0;border-radius:0;
 }
 .market-panel .ms-overview .overview-queue-copy {gap:4px}
-.market-panel .ms-overview-top .overview-queue-copy strong {font-size:.85rem;line-height:1.28}
-.market-panel .ms-overview-top .overview-queue-copy > span {
+.market-panel .ms-overview-side .overview-queue-copy strong {font-size:.85rem;line-height:1.28}
+.market-panel .ms-overview-side .overview-queue-copy > span {
   display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;
   font-size:.74rem;line-height:1.27;
 }
-.market-panel .ms-overview-top .overview-queue-copy small {font-size:.70rem;line-height:1.28}
-.market-panel .ms-overview-top .overview-queue-footer {margin-top:auto;padding-top:5px}
-.market-panel .ms-overview-top .overview-queue-footer button {
+.market-panel .ms-overview-side .overview-queue-copy small {font-size:.70rem;line-height:1.28}
+.market-panel .ms-overview-side .overview-queue-footer {margin-top:auto;padding-top:5px}
+.market-panel .ms-overview-side .overview-queue-footer button {
   min-height:44px;padding:0;color:var(--brand);
 }
 .ms-cues {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:21px}
@@ -1804,7 +1785,7 @@ html.market-panel[data-theme=dark] {
 .ms-cue-arrow {flex:none;color:var(--muted)}
 .ms-cue strong {font-size:.88rem;font-weight:560;line-height:1.34;overflow-wrap:anywhere;text-wrap:pretty}
 .ms-cue[data-tone=risk] .ms-cue-label {background:var(--poor-bg);color:var(--poor)}
-.ms-portfolio,.ms-work {margin-top:23px;border-top:1px solid var(--line);padding-top:18px}
+
 .ms-section-head {display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
 .ms-section-head h2 {
  display:flex;align-items:center;gap:10px;margin:0;min-width:0;
@@ -1815,16 +1796,13 @@ html.market-panel[data-theme=dark] {
  background:var(--panel2);color:var(--ink-soft)
 }
 .ms-section-head .minor {min-height:44px;margin:0;flex:none;color:var(--brand)}
-.market-panel .ms-portfolio .register {padding:10px 14px 3px;background:var(--panel2);border-color:transparent}
-.market-panel .ms-portfolio .project-register-head {
-  margin:0;padding:8px 8px 10px;background:var(--surface);border-radius:10px 10px 0 0;
-}
+
 .market-panel .ms-portfolio .project-register-row {
   min-height:59px;padding:12px 8px;background:var(--surface);border-color:var(--line);
 }
-.market-panel .ms-portfolio .project-register-row:last-child {border-radius:0 0 10px 10px;margin-bottom:9px}
+
 .market-panel .ms-portfolio .project-register-row:hover,
-.market-panel .ms-portfolio .project-register-row:focus-visible {background:var(--selection-bg)}
+
 .market-panel .ms-portfolio :is(.project-register-row,.project-register-head) {
   grid-template-columns:minmax(0,1.04fr) minmax(0,.62fr) minmax(0,1.14fr) minmax(121px,.69fr);
 }
@@ -1833,11 +1811,6 @@ html.market-panel[data-theme=dark] {
 }
 .market-panel .panel-shell .project-register-row .pr-state:is(.known,.done) {color:var(--positive)}
 .market-panel .panel-shell .project-register-row .pr-state:before {width:6px;height:6px;flex-basis:6px}
-.market-panel .ms-work {display:grid;grid-template-columns:minmax(240px,.72fr) minmax(0,1.28fr);gap:16px}
-.market-panel .ms-work .overview-measures {margin:0}
-.market-panel .ms-work .overview-measures-grid {gap:12px}
-.market-panel .ms-work .overview-measures-grid > * {padding:15px 17px}
-.market-panel .ms-work .overview-measures-grid :is(h2,h3) {font-family:var(--ms-font)}
 
 .market-panel .panel-shell :is(.task-filters,.ops-seg,.segmented) button {
   min-height:38px;border-radius:999px;
@@ -1845,9 +1818,6 @@ html.market-panel[data-theme=dark] {
 .market-panel .panel-shell button[aria-pressed=true] {background:var(--selection-bg);color:var(--brand)}
 .market-panel .panel-shell :is(.work-row,.choice-row,.decision-link,.feed-entry,.agenda-item,.search-hit) {
   border-color:var(--line);
-}
-.market-panel .panel-shell :is(.work-row,.choice-row,.decision-link,.search-hit):hover {
-  background:var(--panel2)
 }
 .market-panel .dp-page,.market-panel .dp-page :is(.dp-card,.dp-panel,.dp-main) {
   --dp-line:var(--fine);--dp-ink:var(--ink);--dp-brand:var(--brand);--dp-tint:var(--selection-bg);
@@ -1871,48 +1841,40 @@ html.market-panel[data-theme=dark] {
 @media (max-width:1240px) and (min-width:1101px) {
   .market-panel .panel-shell {grid-template-columns:151px minmax(0,1fr);gap:20px;padding-inline:23px}
   .market-panel .topbar-in {padding-inline:23px}
-  .ms-overview-top {grid-template-columns:minmax(160px,.88fr) minmax(204px,1.08fr) minmax(231px,1.22fr)}
+  
   .ms-hero {padding-inline:15px}
 }
 @media (max-width:1100px) {
   .market-panel .topbar-in {height:57px;padding-inline:24px}
   .market-panel .panel-shell {padding:0 24px}
-  .market-panel .panel-shell .nav {
-    position:static;min-height:0;margin:12px 0 18px;border-radius:14px;padding:5px;gap:3px;
-  }
-  .market-panel .panel-shell .nav a {min-height:43px;justify-content:center;gap:5px;flex:1 0 auto}
-  .market-panel .panel-shell .nav a[data-id=journal] {margin:0}
+
 }
 @media (min-width:761px) and (max-width:950px) {
   .ms-overview-top {grid-template-columns:minmax(0,.93fr) minmax(0,1.07fr)}
-  .ms-overview-top .overview-queue {grid-column:1/-1}
-  .market-panel .ms-overview-top .overview-queue-list {
+  .market-panel .ms-overview-side .overview-queue-list {
     display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;
   }
-  .market-panel .ms-overview-top .overview-queue-row {align-items:start}
-  .market-panel .ms-overview-top .overview-queue-row + .overview-queue-row {
+  .market-panel .ms-overview-side .overview-queue-row {align-items:start}
+  .market-panel .ms-overview-side .overview-queue-row + .overview-queue-row {
     border-top:0;border-inline-start:1px solid var(--line);padding-inline-start:10px;margin-inline-start:8px;
   }
-  .market-panel .ms-overview-top .overview-queue-chevron {margin-top:6px}
+  .market-panel .ms-overview-side .overview-queue-chevron {margin-top:6px}
 }
 @media (max-width:810px) {
   .market-panel .panel-shell {padding-inline:17px}
   .market-panel .topbar-in {padding-inline:17px}
   .market-panel .panel-shell .head {gap:9px}
-  .market-panel .panel-shell .nav {display:flex;flex-wrap:wrap}
-  .market-panel .panel-shell .nav a {flex:1 1 27%;font-size:.8rem}
-  .market-panel .panel-shell .nav a[data-id=journal] {grid-column:auto}
+
   .ms-cues {grid-template-columns:repeat(2,minmax(0,1fr))}
-  .market-panel .ms-work {grid-template-columns:minmax(0,1fr)}
+
   .market-panel .ms-portfolio :is(.project-register-row,.project-register-head) {
     grid-template-columns:minmax(0,1fr) auto;
   }
-  .market-panel .ms-portfolio .project-register-row:first-of-type {border-radius:10px 10px 0 0}
+
   .market-panel .panel-shell .project-register-row .pr-state {text-align:left;justify-self:end;max-width:100%}
 }
 @media (max-width:760px) {
   .ms-overview-top {grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}
-  .ms-overview-top .overview-queue {grid-column:1/-1}
   .ms-hero {min-height:238px}
   .ms-metric {min-height:114px;padding:11px}
 }
@@ -1921,18 +1883,17 @@ html.market-panel[data-theme=dark] {
   .market-panel .panel-shell .head {align-items:flex-start;flex-wrap:wrap}
   .market-panel .panel-shell .profile-control {padding:5px 8px}
   .market-panel .panel-shell .profile-picker {min-inline-size:7rem}
-  .market-panel .panel-shell .nav a {padding-inline:5px;font-size:.73rem;min-height:44px}
-  .market-panel .ms-nav-icon,.market-panel .ms-nav-icon svg {width:13px;height:13px;flex-basis:13px}
+
   .ms-overview-top,.ms-metrics {gap:8px}
   .ms-overview-top {grid-template-columns:1fr}
   .ms-hero {min-height:214px}
-  .ms-gauge {max-width:128px}
+  .ms-gauge {max-width:115px}
   .ms-hero .ms-hero-link {min-height:38px}
   .ms-metrics {grid-template-columns:repeat(2,minmax(0,1fr))}
   .ms-cues {gap:8px;margin-top:13px}
-  .ms-cue {min-height:104px;padding:9px}
+  .ms-cue {min-height:97px;padding:9px}
   .ms-section-head .minor {font-size:.78rem}
-  .market-panel .ms-work .overview-measures-grid {grid-template-columns:1fr}
+
 }
 
 .market-panel .demo-label {
@@ -1959,14 +1920,14 @@ html.market-panel[data-theme=dark] {
 @media(max-width:520px) {
  .market-panel .topbar .brand img {width:min(26vw,140px)}
  .market-panel .demo-label {margin:0;padding:4px}
- .market-panel .topbar .tb-search {width:94px;flex:0 1 94px}
+ 
 }
 
 /* Rearrange the incumbent overview without introducing any visible copy. */
 .market-panel .panel-shell .ms-overview-top .ms-hero {
   grid-template-rows:auto 1fr;min-height:0;padding:19px 18px 18px;
 }
-.ms-hero .ms-gauge {width:min(100%,179px)}
+.ms-hero .ms-gauge {width:min(100%,145px)}
 .market-panel .panel-shell .ms-task-kpis {
   display:grid;min-width:0;align-self:stretch;grid-template-rows:1fr;color:var(--ink);
 }
@@ -1981,15 +1942,15 @@ html.market-panel[data-theme=dark] {
   gap:12px;margin:0;min-height:0;
 }
 .market-panel .ms-task-kpis .task-light-legend button {
-  display:grid;grid-template-columns:minmax(0,1fr) 27px;grid-template-rows:auto 1fr;
-  align-items:start;justify-items:start;align-content:space-between;min-height:132px;padding:14px 13px;
+  display:grid;grid-template-columns:minmax(0,1fr) 25px;grid-template-rows:auto 1fr;
+  align-items:start;justify-items:start;align-content:space-between;min-height:106px;padding:12px 12px;
   gap:10px;min-width:0;width:100%;border:1px solid transparent;border-radius:var(--ms-card-radius);
   background:var(--panel2);color:var(--ink);text-align:left;
 }
 .market-panel .ms-task-kpis .task-light-legend button:first-child {grid-column:1/-1}
 .market-panel .ms-task-kpis .task-light-legend button:is(:hover,:focus-visible) {border-color:var(--fine)}
 .market-panel .ms-task-kpis .task-light-legend button b {
-  grid-column:1;grid-row:1;font-size:clamp(33px,4.25vw,48px);
+  grid-column:1;grid-row:1;font-size:clamp(28px,3.35vw,40px);
   font-weight:510;line-height:1;letter-spacing:-.035em;color:var(--ink);
 }
 .market-panel .ms-task-kpis .task-light-legend button span {
@@ -2006,12 +1967,7 @@ html.market-panel[data-theme=dark] {
 .market-panel .ms-task-kpis .task-light-legend button[data-tone=done]::before {
   background:var(--positive-bg);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--positive) 33%,transparent);
 }
-.market-panel .ms-work {
-  grid-template-columns:minmax(0,1.8fr) minmax(220px,1fr);align-items:start;
-  margin-top:22px;padding-top:18px;
-}
-.market-panel .ms-overview-tasks {grid-column:2;grid-row:1;min-width:0}
-.market-panel .ms-portfolio {grid-column:1;grid-row:1;padding:0;margin:0;border:0;min-width:0}
+
 .market-panel .ms-portfolio .project-register-row :is(.pr-name,.pr-person,.pr-action) {min-width:0;overflow-wrap:anywhere}
 .market-panel .ms-portfolio :is(.project-register-head,.project-register-row) {
  grid-template-columns:minmax(0,1fr) minmax(0,.6fr) minmax(0,1fr) minmax(114px,.68fr);
@@ -2020,12 +1976,12 @@ html.market-panel[data-theme=dark] {
 .market-panel .ms-overview-tasks .overview-queue-row {border-radius:0;padding-block:10px}
 .market-panel .ms-overview .overview-measures {margin-top:25px}
 @media (min-width:761px) and (max-width:950px) {
- .market-panel .panel-shell .ms-overview-top .ms-hero {min-height:270px}
- .market-panel .ms-task-kpis .task-light-legend button {min-height:113px}
+ .market-panel .panel-shell .ms-overview-top .ms-hero {min-height:0}
+ .market-panel .ms-task-kpis .task-light-legend button {min-height:100px}
 }
 @media (max-width:1024px) {
-  .market-panel .ms-work {grid-template-columns:1fr}
-  .market-panel .ms-overview-tasks,.market-panel .ms-portfolio {grid-row:auto;grid-column:1}
+
+  
   .market-panel .ms-overview-tasks .overview-queue-list {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
   .market-panel .ms-overview-tasks .overview-queue-row + .overview-queue-row {border-top:0;border-inline-start:1px solid var(--line);padding-inline-start:12px}
 }
@@ -2033,11 +1989,11 @@ html.market-panel[data-theme=dark] {
  .market-panel .ms-portfolio .project-register-row {grid-template-columns:minmax(0,1fr) auto}
 }
 @media (max-width:760px) {
- .market-panel .panel-shell .ms-overview-top .ms-hero {min-height:245px}
- .market-panel .ms-task-kpis .task-light-legend button {min-height:104px}
+ .market-panel .panel-shell .ms-overview-top .ms-hero {min-height:0}
+ .market-panel .ms-task-kpis .task-light-legend button {min-height:97px}
 }
 @media (max-width:520px) {
- .market-panel .panel-shell .ms-overview-top .ms-hero {min-height:191px}
+ .market-panel .panel-shell .ms-overview-top .ms-hero {min-height:166px}
  .market-panel .ms-task-kpis .task-light-legend {grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:1fr;gap:8px}
  .market-panel .ms-task-kpis .task-light-legend button:first-child {grid-column:auto}
  .market-panel .ms-task-kpis .task-light-legend button {min-height:98px;padding:9px 8px}
@@ -2048,8 +2004,9 @@ html.market-panel[data-theme=dark] {
 
 @media (min-width:791px) and (max-width:1240px) {
  .market-panel .ms-portfolio .project-register-head span:nth-child(2) {display:none}
+
  .market-panel .ms-portfolio :is(.project-register-head,.project-register-row) {
-   grid-template-columns:minmax(0,1.14fr) minmax(0,1fr) minmax(126px,.71fr);column-gap:12px
+   grid-template-columns:minmax(0,1.14fr) minmax(0,1fr) minmax(144px,.71fr);column-gap:12px
  }
  .market-panel .ms-portfolio .project-register-row {row-gap:4px;align-items:start}
  .market-panel .ms-portfolio .project-register-row .pr-name {grid-column:1;grid-row:1}
@@ -2062,7 +2019,7 @@ html.market-panel[data-theme=dark] {
 @media(max-width:790px){.market-panel .ms-portfolio .project-register-head{display:none}}
 
 /* Final review: align status graphics, preserve full desk copy, and tighten iPad chrome. */
-.market-panel .ms-overview-top .overview-queue-copy > span {
+.market-panel .ms-overview-side .overview-queue-copy > span {
   display:block;-webkit-line-clamp:unset;overflow:visible;
 }
 .market-panel .ms-task-kpis [data-tone=done] {--ms-status-ink:var(--positive)}
@@ -2072,7 +2029,7 @@ html.market-panel[data-theme=dark] {
 .market-panel .ms-task-kpis .task-light-legend button::before {content:none;display:none}
 .market-panel .ms-task-kpis .task-light-legend .ms-kpi-icon {
   position:relative;display:grid;place-items:center;grid-column:2;grid-row:1;align-self:start;justify-self:end;
-  width:27px;height:27px;border-radius:9px;color:var(--ms-status-ink);
+  width:25px;height:25px;border-radius:8px;color:var(--ms-status-ink);
   background:color-mix(in srgb,var(--ms-status-ink) 13%,var(--surface));overflow:visible;
 }
 .market-panel .ms-kpi-icon svg {width:15px;height:15px}
@@ -2088,14 +2045,12 @@ html.market-panel[data-theme=dark] {
   background:currentColor;transform:translateY(-2px);box-shadow:0 5px 0 -.35px currentColor;
 }
 .market-panel .panel-shell .register {
-  background:var(--panel2);border-color:transparent;padding:10px 14px 7px;
+  background:var(--surface);border-color:var(--fine);padding:clamp(14px,2.05vw,23px);
 }
 .market-panel .panel-shell .register .project-register-head {
-  margin-top:0;padding-block:9px;background:var(--surface);border-radius:10px 10px 0 0;
+  margin-top:0;padding-block:10px;background:var(--panel2);border-radius:9px 9px 0 0;
 }
-.market-panel .panel-shell .register .project-register-row {background:var(--surface);border-color:var(--line)}
-.market-panel .panel-shell .register .project-register-row:last-child {border-radius:0 0 10px 10px}
-.market-panel .panel-shell .register .project-register-row:is(:hover,:focus-visible) {background:var(--selection-bg)}
+
 .market-panel .panel-shell .dp-status {
   display:inline-flex;align-items:center;gap:6px;min-height:28px;
   border-radius:8px;padding:6px 10px;font-size:12px;font-weight:600;line-height:1.2;
@@ -2106,16 +2061,169 @@ html.market-panel[data-theme=dark] {
   content:'';width:6px;height:6px;flex:0 0 6px;background:currentColor;border-radius:50%;
 }
 @media(min-width:600px) and (max-width:810px) {
- .market-panel .panel-shell .nav {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}
- .market-panel .panel-shell .nav a {grid-column:auto;min-width:0;text-align:center;padding-inline:4px}
+
  .market-panel .panel-shell .head {flex-direction:row;justify-content:space-between;align-items:center;text-align:left}
  .market-panel .panel-shell .head > div:first-child {width:auto;min-width:0}
 }
 
+.market-panel .ms-overview {
+  display:grid;grid-template-columns:minmax(0,1.64fr) minmax(0,1fr);
+  align-items:start;gap:18px;
+}
+.market-panel .ms-overview-main,
+.market-panel .ms-overview-side {display:grid;gap:18px;min-width:0}
+.market-panel .ms-overview > .overview-measures {grid-column:1/-1;margin:0}
+.market-panel .ms-portfolio .register .project-register-head {margin:0}
+.market-panel .ms-portfolio .register .project-register-row {margin-bottom:0}
+
+@media (max-width:1100px) {
+  .market-panel .ms-overview {grid-template-columns:minmax(0,1fr);gap:14px}
+  .market-panel .ms-overview-main,
+  .market-panel .ms-overview-side {display:contents}
+  .market-panel .ms-overview-top {order:0}
+  .market-panel .ms-portfolio {order:1}
+  .market-panel .ms-overview-side > .overview-queue {order:2}
+  .market-panel .ms-overview-tasks {order:3}
+  .market-panel .ms-overview > .overview-measures {order:4}
+}
+
+/* One table header and row rhythm for the register and analytical tables. */
+.market-panel .panel-shell {
+  --ms-table-x:10px;--ms-table-y:10px;--ms-table-head:var(--panel2);
+}
+.market-panel .panel-shell .project-register-head,
+.market-panel .panel-shell :is(.dp-chart-values,.matrix-wrap,.ops-table-wrap) th {
+  font-size:.75rem;font-weight:560;line-height:1.3;color:var(--muted);
+  background:var(--ms-table-head);padding:var(--ms-table-y) var(--ms-table-x);
+}
+.market-panel .panel-shell .project-register-row {
+  min-height:44px;padding:var(--ms-table-y) var(--ms-table-x);
+  border-color:var(--line);
+}
+.market-panel .panel-shell :is(.dp-chart-values,.matrix-wrap,.ops-table-wrap) td {
+  padding:var(--ms-table-y) var(--ms-table-x);border-color:var(--line);
+}
+.market-panel .panel-shell :is(.dp-chart-values,.matrix-wrap,.ops-table-wrap) th {
+  border-color:var(--line);
+}
+.market-panel .issue-list .choice-row {
+  border-top:1px solid var(--line);padding:13px 12px;gap:12px;
+}
+.market-panel .issue-list .choice-row:first-of-type {margin-top:10px}
+
+.panel-shell .nav.panel-navigation {
+  display:flex;flex-direction:column;align-self:start;align-content:start;
+  position:sticky;top:88px;min-width:0;margin:0;padding:12px;
+  min-height:calc(100svh - 112px);gap:2px;border-radius:22px;background:var(--panel2);
+}
+.panel-shell .panel-navigation a {
+  display:flex;align-items:center;gap:10px;min-width:0;min-height:44px;
+  padding:8px 9px;border-radius:10px;line-height:1.3;font-size:.82rem;color:var(--ink-soft);
+}
+.panel-shell .panel-navigation a[hidden] {display:none}
+.panel-shell .panel-navigation a.active {color:var(--brand);background:var(--selection-bg);font-weight:630}
+.panel-shell .panel-navigation a:not(.active):hover {background:var(--surface)}
+.panel-shell .panel-navigation a:focus-visible {
+  background:var(--selection-bg);outline:0;text-decoration:underline;text-underline-offset:.2em;
+}
+.panel-shell .panel-navigation .panel-nav-icon {flex:0 0 16px;width:16px;height:16px}
+.panel-shell .panel-navigation a[data-id=journal] {font-size:.82rem}
+.panel-shell .panel-navigation a[data-id=journal].active {color:var(--brand)}
+.panel-shell .ml .ml-nav {justify-content:flex-end}
+
+@media (max-width:1100px) {
+  .panel-shell .nav.panel-navigation {
+    position:static;flex-direction:row;flex-wrap:wrap;min-height:0;
+    margin:12px 0 18px;border-radius:14px;padding:5px;gap:3px;
+  }
+  .panel-shell .panel-navigation a {flex:1 1 auto;justify-content:center;text-align:center;gap:6px}
+  .panel-shell .panel-navigation a[data-id=journal] {margin:0}
+}
+@media (min-width:600px) and (max-width:810px) {
+  .panel-shell .nav.panel-navigation {display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+  .panel-shell .panel-navigation a {grid-column:auto;padding-inline:4px}
+  .panel-shell .panel-navigation a[data-id=journal] {grid-column:auto}
+}
+@media (max-width:599px) {
+  .panel-shell .nav.panel-navigation {display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+  .panel-shell .panel-navigation a {font-size:.73rem;padding-inline:4px}
+  .panel-shell .panel-navigation a[data-id=journal] {grid-column:auto;font-size:.73rem}
+  .panel-shell .panel-navigation .panel-nav-icon {flex-basis:13px;width:13px;height:13px}
+}
+@media print {
+  .panel-shell .nav.panel-navigation {display:none}
+}
+
+/* Market Score's alert rows share a panel and use a dot for the signal. */
+.panel-shell .dp-essence-grid {display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.panel-shell .dp-essence-item,
+.panel-shell .dp-essence-item.adverse {
+  position:relative;min-width:0;
+  padding:11px 0 11px 17px;border:0;border-top:1px solid var(--fine);
+  border-radius:0;background:transparent;
+}
+.panel-shell .dp-essence-item::before {
+  content:'';position:absolute;left:0;top:16px;width:7px;height:7px;
+  border-radius:50%;background:var(--dp-brand);
+}
+.panel-shell .dp-essence-item.adverse::before {background:var(--dp-risk)}
+.panel-shell .dp-essence-item span {
+  margin-bottom:3px;font-size:.78rem;letter-spacing:normal;text-transform:none;
+}
+.panel-shell .dp-essence-item:last-child {padding-bottom:0}
+
+.topbar .tb-search {
+  width:clamp(124px,18vw,218px);min-height:44px;flex:0 1 auto;
+  padding:0 12px;border-color:transparent;border-radius:12px;
+  background:var(--panel2);color:var(--ink);
+}
+.topbar .tb-search:focus-within {background:var(--selection-bg);border-color:transparent}
+.topbar .tb-search input {width:100%;min-height:42px;min-width:0;border-radius:10px;background:transparent}
+.panel-shell .search-results {
+  background:var(--surface);border-color:var(--fine);border-radius:20px;
+  padding:clamp(14px,2.05vw,23px);
+}
+.panel-shell .search-hit {
+  padding:12px 10px;min-height:44px;border-color:var(--fine);
+}
+@media(max-width:420px) {
+  .topbar .tb-search {width:clamp(102px,34vw,136px);padding-inline:8px}
+}
+
+/* The row itself is the focus and touch surface, including the trailing icon. */
+.panel-shell :is(.choice-row,.decision-link,.project-register-row,.work-row,
+                 .overview-queue-row,.search-hit,.feed-project,button.ops-event-row) {
+  min-height:44px;outline:none;
+}
+.panel-shell :is(.choice-row,.decision-link,.project-register-row,.work-row,
+                 .overview-queue-row,.search-hit,.feed-project,button.ops-event-row):is(:focus-visible,:active) {
+  background:var(--selection-bg);border-radius:12px;border-top-color:transparent;
+  text-decoration:none;box-shadow:none;
+}
+.panel-shell :is(.choice-row,.decision-link,.project-register-row,.work-row,
+                 .overview-queue-row,.search-hit,.feed-project,button.ops-event-row):is(:focus-visible,:active)
+                 :is(b,strong,em,small,span) {
+  text-decoration:none;
+}
+.panel-shell :is(.choice-row,.decision-link,.project-register-row,.work-row,
+                 .overview-queue-row,.search-hit,.feed-project,button.ops-event-row):focus-visible + button {
+  border-top-color:transparent;
+}
+@media (hover:hover) and (pointer:fine) {
+  .panel-shell :is(.choice-row,.decision-link,.project-register-row,.work-row,
+                   .overview-queue-row,.search-hit,.feed-project,button.ops-event-row):hover {
+    background:var(--selection-bg);border-radius:12px;border-top-color:transparent;text-decoration:none;
+  }
+  .panel-shell :is(.choice-row,.decision-link,.project-register-row,.work-row,
+                   .overview-queue-row,.search-hit,.feed-project,button.ops-event-row):hover + button {
+    border-top-color:transparent;
+  }
+}
+
 </style>
 </head><body>
-<div id="app" hidden><header class="topbar"><div class="topbar-in"><a href="#overview" data-action="nav" data-id="overview" class="brand" aria-label="Уралхим · обзор"><img src="data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIGlkPSLQodC70L7QuV8xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4PSIwcHgiIHk9IjBweCIKCSB2aWV3Qm94PSIxNiAyNDIgODEwIDExMSIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgODQxLjkgNTk1LjM7IiB4bWw6c3BhY2U9InByZXNlcnZlIj4KPHN0eWxlIHR5cGU9InRleHQvY3NzIj4KCS5zdDB7ZmlsbDojMDAzMkEwO30KCS5zdDF7ZmlsbDojMDA5NDVEO30KCS5zdDJ7ZmlsbDojQURBQ0FGO30KPC9zdHlsZT4KPGc+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDQwLjMsMjYwdjQ2LjJoMGMtMC40LDYuNS0yLjMsMTMtMTAuOCwxM3YxN2MyOC44LDAsMjkuNy0xMSwyOS43LTI5LjlWMjc3aDM1LjF2NTkuMmgxOS42VjI2MEg0NDAuM3oiLz4KCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0zMzMuMSwyODQuM0MzMzMuMSwyODQuMywzMzMuMSwyODQuMywzMzMuMSwyODQuM0MzMzMuMSwyODQuMywzMzMuMSwyODQuMywzMzMuMSwyODQuMwoJCWMwLTI0LTIxLjQtMjQtMzkuMS0yNC4zdjBoLTQwLjl2NzYuMmgxOS42di0yNy42aDIxLjNsMCwwQzMxMS43LDMwOC4zLDMzMy4xLDMwOC4zLDMzMy4xLDI4NC4zeiBNMjkzLjIsMjk0aC0yMC42di0xOS40aDIwLjYKCQljMTQuMywwLDIwLjEsMCwyMC4xLDkuN0MzMTMuMywyOTQsMzA3LjUsMjk0LDI5My4yLDI5NHoiLz4KCTxwb2x5Z29uIGNsYXNzPSJzdDAiIHBvaW50cz0iMjAxLjcsMjk1LjkgMTgwLjEsMjYwIDE1NS41LDI2MCAxOTAuMiwzMTUuMyAxNzguMywzMzYuMiAyMDEuOCwzMzYuMiAyNDYuMSwyNjAgMjIyLjcsMjYwIAkiLz4KCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0zNjEsMjYwbC0zNC45LDc2LjJoMjEuMmw2LjUtMTQuNmg0MC40bDYuNywxNC42aDIyLjZMMzg3LDI2MEgzNjF6IE0zNjAuMywzMDYuOWwxMy4zLTMwLjJsMTMuOSwzMC4ySDM2MC4zeiIKCQkvPgoJPHBvbHlnb24gY2xhc3M9InN0MSIgcG9pbnRzPSI3OTIuNiwyNjAgNzY5LjEsMzIwLjYgNzQ1LjcsMjYwIDcxNC42LDI2MCA3MTQuNiwzMzYuMiA3MzQuMiwzMzYuMiA3MzQuMiwyODEgNzU2LjUsMzM2LjIgCgkJNzgxLjQsMzM2LjIgODA0LDI4MC4xIDgwNCwzMzYuMiA4MjMuNiwzMzYuMiA4MjMuNiwyNjAgCSIvPgoJPHBvbHlnb24gY2xhc3M9InN0MSIgcG9pbnRzPSI2MzksMzEyLjcgNjM5LDI2MCA2MTkuNSwyNjAgNjE5LjUsMzM2LjIgNjQxLDMzNi4yIDY4MS41LDI4NC4zIDY4MS41LDMzNi4yIDcwMS4xLDMzNi4yIDcwMS4xLDI2MCAKCQk2NzkuMywyNjAgCSIvPgoJPHBvbHlnb24gY2xhc3M9InN0MSIgcG9pbnRzPSI1ODcuNiwyNjAgNTY3LjYsMjgzLjUgNTQ4LjMsMjYwIDUyMi44LDI2MCA1NTQuOCwyOTguNSA1MjIuOCwzMzYuMiA1NDQuOCwzMzYuMiA1NjUuNiwzMTIuMiAKCQk1ODUuNCwzMzYuMiA2MTAuOSwzMzYuMiA1NzguNiwyOTcuMyA2MTAuOSwyNjAgCSIvPgoJPHBhdGggY2xhc3M9InN0MSIgZD0iTTEwNC40LDMxOC45Yy04LDAtMTQuNSw2LjUtMTQuNSwxNC41YzAsOCw2LjUsMTQuNSwxNC41LDE0LjVjOCwwLDE0LjUtNi41LDE0LjUtMTQuNQoJCUMxMTksMzI1LjQsMTEyLjQsMzE4LjksMTA0LjQsMzE4Ljl6Ii8+Cgk8Zz4KCQkKCQkJPGVsbGlwc2UgdHJhbnNmb3JtPSJtYXRyaXgoMC4zODI3IC0wLjkyMzkgMC45MjM5IDAuMzgyNyAtMTk5LjUzODYgMjI1LjAyMjQpIiBjbGFzcz0ic3QyIiBjeD0iNjguNiIgY3k9IjI2MS44IiByeD0iMTQuNSIgcnk9IjE0LjUiLz4KCTwvZz4KCTxnPgoJCQoJCQk8ZWxsaXBzZSB0cmFuc2Zvcm09Im1hdHJpeCgwLjM4MjcgLTAuOTIzOSAwLjkyMzkgMC4zODI3IC0yNTQuNzMxIDIxNC4wNDQpIiBjbGFzcz0ic3QyIiBjeD0iMzIuOCIgY3k9IjI5Ny42IiByeD0iMTQuNSIgcnk9IjE0LjUiLz4KCTwvZz4KCTxnPgoJCTxwYXRoIGNsYXNzPSJzdDIiIGQ9Ik0xMDQuNCwyODMuMWMtOCwwLTE0LjUsNi41LTE0LjUsMTQuNWMwLDgsNi41LDE0LjUsMTQuNSwxNC41YzgsMCwxNC41LTYuNSwxNC41LTE0LjUKCQkJQzExOSwyODkuNiwxMTIuNCwyODMuMSwxMDQuNCwyODMuMXoiLz4KCTwvZz4KCTxnPgoJCTxwYXRoIGNsYXNzPSJzdDIiIGQ9Ik02OC42LDMxOC45Yy04LDAtMTQuNSw2LjUtMTQuNSwxNC41YzAsOCw2LjUsMTQuNSwxNC41LDE0LjVjOCwwLDE0LjUtNi41LDE0LjUtMTQuNQoJCQlDODMuMSwzMjUuNCw3Ni42LDMxOC45LDY4LjYsMzE4Ljl6Ii8+Cgk8L2c+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDcuNCwzMzIuOGMwLjUtNC4zLDEtOS4xLDYuMi0xNC40YzQuNS00LjUsOS4zLTUuMiwxMy44LTUuOWM0LjEtMC42LDgtMS4yLDExLjQtNC42YzMuNC0zLjQsNC03LjMsNC42LTExLjQKCQljMC43LTQuNiwxLjQtOS4zLDUuOS0xMy44YzUuMi01LjIsMTAuMS01LjgsMTQuNC02LjJjMy44LTAuNCw3LjQtMC44LDEwLjktNC4zYzMuMi0zLjIsNC43LTcuNiw0LjEtMTIuMmMtMC40LTMuMS0xLjktNi4xLTQuMS04LjQKCQljLTIuMy0yLjMtNS4zLTMuNy04LjQtNC4xYy00LjUtMC42LTksMC45LTEyLjIsNC4xYy0zLjUsMy41LTMuOSw3LjEtNC4zLDEwLjljLTAuNSw0LjMtMSw5LjEtNi4yLDE0LjRjLTQuNSw0LjUtMTAuOCw2LjctMTcuMSw2LjEKCQljLTQuOC0wLjUtOS40LTIuNi0xMi44LTYuMWMtNS4yLTUuMi01LjgtMTAuMS02LjItMTQuNGMtMC40LTMuOC0wLjgtNy40LTQuMy0xMC45Yy0yLjgtMi44LTYuNC00LjMtMTAuMy00LjNjLTAuNiwwLTEuMywwLTEuOSwwLjEKCQljLTMuMSwwLjQtNi4xLDEuOS04LjQsNC4xYy0yLjMsMi4zLTMuNyw1LjMtNC4xLDguNGMtMC42LDQuNSwwLjksOSw0LjEsMTIuMmMzLjUsMy41LDcuMSwzLjksMTAuOSw0LjNjNC4zLDAuNSw5LjEsMSwxNC40LDYuMgoJCWMzLjUsMy41LDUuNyw4LDYuMSwxMi44YzAuNiw2LjQtMS42LDEyLjYtNi4xLDE3LjFjLTUuMiw1LjItMTAuMSw1LjgtMTQuNCw2LjJjLTMuOCwwLjQtNy40LDAuOC0xMC45LDQuMwoJCWMtMy4yLDMuMi00LjcsNy42LTQuMSwxMi4yYzAuNCwzLjEsMS45LDYuMSw0LjEsOC40YzIuMywyLjMsNS4yLDMuNyw4LjQsNC4xYzQuNSwwLjYsOS0wLjksMTIuMi00LjEKCQlDNDYuNiwzNDAuMiw0NywzMzYuNiw0Ny40LDMzMi44eiIvPgo8L2c+Cjwvc3ZnPgo=" alt="Уралхим" width="144" height="20"></a><div class="grow"></div><label class="tb-search"><svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" id="query" aria-label="Поиск по панели" placeholder="Поиск"></label><button type="button" data-action="theme" class="tb-btn icon" aria-label="Сменить тему" title="Сменить тему"><svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 15A8.5 8.5 0 0 1 9 4a8.5 8.5 0 1 0 11 11Z"/></svg></button></div></header>
-<div class="panel-shell"><nav class="nav" aria-label="Разделы панели"><a href="#overview" data-action="nav" data-id="overview">Обзор</a><a href="#projects" data-action="nav" data-id="projects">Проекты</a><a href="#tasks" data-action="nav" data-id="tasks">Поручения</a><a href="#decisions" data-action="nav" data-id="decisions">Решения</a><a href="#business" data-action="nav" data-id="business">Показатели</a><a href="#meetingTimeline" data-action="nav" data-id="meetingTimeline">Встречи</a><a href="#agenda" data-action="nav" data-id="agenda">Повестка</a><a href="#meetings" data-action="nav" data-id="meetings">Источники обзора</a><a href="#journal" data-action="nav" data-id="journal">История решений</a></nav><main><div class="head"><div><h1 id="headline" tabindex="-1">Контроль исполнения</h1><p class="subhead" id="subhead"></p></div><div class="profile-control"><span id="monogram" class="monogram">ДА</span><div><label for="profile">Профиль</label><span class="profile-picker" id="profile-value" aria-hidden="true">Д.А.</span><select id="profile"><option value="da">Д.А.</option><option value="daDesk">Ассистент</option></select></div></div></div><div id="view"></div><div id="message" role="status"></div></main></div>
+<div id="app" hidden><header class="topbar"><div class="topbar-in"><a href="#overview" data-action="nav" data-id="overview" class="brand" aria-label="Уралхим · обзор"><img src="data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIGlkPSLQodC70L7QuV8xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4PSIwcHgiIHk9IjBweCIKCSB2aWV3Qm94PSIxNiAyNDIgODEwIDExMSIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgODQxLjkgNTk1LjM7IiB4bWw6c3BhY2U9InByZXNlcnZlIj4KPHN0eWxlIHR5cGU9InRleHQvY3NzIj4KCS5zdDB7ZmlsbDojMDAzMkEwO30KCS5zdDF7ZmlsbDojMDA5NDVEO30KCS5zdDJ7ZmlsbDojQURBQ0FGO30KPC9zdHlsZT4KPGc+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDQwLjMsMjYwdjQ2LjJoMGMtMC40LDYuNS0yLjMsMTMtMTAuOCwxM3YxN2MyOC44LDAsMjkuNy0xMSwyOS43LTI5LjlWMjc3aDM1LjF2NTkuMmgxOS42VjI2MEg0NDAuM3oiLz4KCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0zMzMuMSwyODQuM0MzMzMuMSwyODQuMywzMzMuMSwyODQuMywzMzMuMSwyODQuM0MzMzMuMSwyODQuMywzMzMuMSwyODQuMywzMzMuMSwyODQuMwoJCWMwLTI0LTIxLjQtMjQtMzkuMS0yNC4zdjBoLTQwLjl2NzYuMmgxOS42di0yNy42aDIxLjNsMCwwQzMxMS43LDMwOC4zLDMzMy4xLDMwOC4zLDMzMy4xLDI4NC4zeiBNMjkzLjIsMjk0aC0yMC42di0xOS40aDIwLjYKCQljMTQuMywwLDIwLjEsMCwyMC4xLDkuN0MzMTMuMywyOTQsMzA3LjUsMjk0LDI5My4yLDI5NHoiLz4KCTxwb2x5Z29uIGNsYXNzPSJzdDAiIHBvaW50cz0iMjAxLjcsMjk1LjkgMTgwLjEsMjYwIDE1NS41LDI2MCAxOTAuMiwzMTUuMyAxNzguMywzMzYuMiAyMDEuOCwzMzYuMiAyNDYuMSwyNjAgMjIyLjcsMjYwIAkiLz4KCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0zNjEsMjYwbC0zNC45LDc2LjJoMjEuMmw2LjUtMTQuNmg0MC40bDYuNywxNC42aDIyLjZMMzg3LDI2MEgzNjF6IE0zNjAuMywzMDYuOWwxMy4zLTMwLjJsMTMuOSwzMC4ySDM2MC4zeiIKCQkvPgoJPHBvbHlnb24gY2xhc3M9InN0MSIgcG9pbnRzPSI3OTIuNiwyNjAgNzY5LjEsMzIwLjYgNzQ1LjcsMjYwIDcxNC42LDI2MCA3MTQuNiwzMzYuMiA3MzQuMiwzMzYuMiA3MzQuMiwyODEgNzU2LjUsMzM2LjIgCgkJNzgxLjQsMzM2LjIgODA0LDI4MC4xIDgwNCwzMzYuMiA4MjMuNiwzMzYuMiA4MjMuNiwyNjAgCSIvPgoJPHBvbHlnb24gY2xhc3M9InN0MSIgcG9pbnRzPSI2MzksMzEyLjcgNjM5LDI2MCA2MTkuNSwyNjAgNjE5LjUsMzM2LjIgNjQxLDMzNi4yIDY4MS41LDI4NC4zIDY4MS41LDMzNi4yIDcwMS4xLDMzNi4yIDcwMS4xLDI2MCAKCQk2NzkuMywyNjAgCSIvPgoJPHBvbHlnb24gY2xhc3M9InN0MSIgcG9pbnRzPSI1ODcuNiwyNjAgNTY3LjYsMjgzLjUgNTQ4LjMsMjYwIDUyMi44LDI2MCA1NTQuOCwyOTguNSA1MjIuOCwzMzYuMiA1NDQuOCwzMzYuMiA1NjUuNiwzMTIuMiAKCQk1ODUuNCwzMzYuMiA2MTAuOSwzMzYuMiA1NzguNiwyOTcuMyA2MTAuOSwyNjAgCSIvPgoJPHBhdGggY2xhc3M9InN0MSIgZD0iTTEwNC40LDMxOC45Yy04LDAtMTQuNSw2LjUtMTQuNSwxNC41YzAsOCw2LjUsMTQuNSwxNC41LDE0LjVjOCwwLDE0LjUtNi41LDE0LjUtMTQuNQoJCUMxMTksMzI1LjQsMTEyLjQsMzE4LjksMTA0LjQsMzE4Ljl6Ii8+Cgk8Zz4KCQkKCQkJPGVsbGlwc2UgdHJhbnNmb3JtPSJtYXRyaXgoMC4zODI3IC0wLjkyMzkgMC45MjM5IDAuMzgyNyAtMTk5LjUzODYgMjI1LjAyMjQpIiBjbGFzcz0ic3QyIiBjeD0iNjguNiIgY3k9IjI2MS44IiByeD0iMTQuNSIgcnk9IjE0LjUiLz4KCTwvZz4KCTxnPgoJCQoJCQk8ZWxsaXBzZSB0cmFuc2Zvcm09Im1hdHJpeCgwLjM4MjcgLTAuOTIzOSAwLjkyMzkgMC4zODI3IC0yNTQuNzMxIDIxNC4wNDQpIiBjbGFzcz0ic3QyIiBjeD0iMzIuOCIgY3k9IjI5Ny42IiByeD0iMTQuNSIgcnk9IjE0LjUiLz4KCTwvZz4KCTxnPgoJCTxwYXRoIGNsYXNzPSJzdDIiIGQ9Ik0xMDQuNCwyODMuMWMtOCwwLTE0LjUsNi41LTE0LjUsMTQuNWMwLDgsNi41LDE0LjUsMTQuNSwxNC41YzgsMCwxNC41LTYuNSwxNC41LTE0LjUKCQkJQzExOSwyODkuNiwxMTIuNCwyODMuMSwxMDQuNCwyODMuMXoiLz4KCTwvZz4KCTxnPgoJCTxwYXRoIGNsYXNzPSJzdDIiIGQ9Ik02OC42LDMxOC45Yy04LDAtMTQuNSw2LjUtMTQuNSwxNC41YzAsOCw2LjUsMTQuNSwxNC41LDE0LjVjOCwwLDE0LjUtNi41LDE0LjUtMTQuNQoJCQlDODMuMSwzMjUuNCw3Ni42LDMxOC45LDY4LjYsMzE4Ljl6Ii8+Cgk8L2c+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDcuNCwzMzIuOGMwLjUtNC4zLDEtOS4xLDYuMi0xNC40YzQuNS00LjUsOS4zLTUuMiwxMy44LTUuOWM0LjEtMC42LDgtMS4yLDExLjQtNC42YzMuNC0zLjQsNC03LjMsNC42LTExLjQKCQljMC43LTQuNiwxLjQtOS4zLDUuOS0xMy44YzUuMi01LjIsMTAuMS01LjgsMTQuNC02LjJjMy44LTAuNCw3LjQtMC44LDEwLjktNC4zYzMuMi0zLjIsNC43LTcuNiw0LjEtMTIuMmMtMC40LTMuMS0xLjktNi4xLTQuMS04LjQKCQljLTIuMy0yLjMtNS4zLTMuNy04LjQtNC4xYy00LjUtMC42LTksMC45LTEyLjIsNC4xYy0zLjUsMy41LTMuOSw3LjEtNC4zLDEwLjljLTAuNSw0LjMtMSw5LjEtNi4yLDE0LjRjLTQuNSw0LjUtMTAuOCw2LjctMTcuMSw2LjEKCQljLTQuOC0wLjUtOS40LTIuNi0xMi44LTYuMWMtNS4yLTUuMi01LjgtMTAuMS02LjItMTQuNGMtMC40LTMuOC0wLjgtNy40LTQuMy0xMC45Yy0yLjgtMi44LTYuNC00LjMtMTAuMy00LjNjLTAuNiwwLTEuMywwLTEuOSwwLjEKCQljLTMuMSwwLjQtNi4xLDEuOS04LjQsNC4xYy0yLjMsMi4zLTMuNyw1LjMtNC4xLDguNGMtMC42LDQuNSwwLjksOSw0LjEsMTIuMmMzLjUsMy41LDcuMSwzLjksMTAuOSw0LjNjNC4zLDAuNSw5LjEsMSwxNC40LDYuMgoJCWMzLjUsMy41LDUuNyw4LDYuMSwxMi44YzAuNiw2LjQtMS42LDEyLjYtNi4xLDE3LjFjLTUuMiw1LjItMTAuMSw1LjgtMTQuNCw2LjJjLTMuOCwwLjQtNy40LDAuOC0xMC45LDQuMwoJCWMtMy4yLDMuMi00LjcsNy42LTQuMSwxMi4yYzAuNCwzLjEsMS45LDYuMSw0LjEsOC40YzIuMywyLjMsNS4yLDMuNyw4LjQsNC4xYzQuNSwwLjYsOS0wLjksMTIuMi00LjEKCQlDNDYuNiwzNDAuMiw0NywzMzYuNiw0Ny40LDMzMi44eiIvPgo8L2c+Cjwvc3ZnPgo=" alt="Уралхим" width="144" height="20"></a><div class="grow"></div><label class="tb-search"><svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" id="query" aria-label="Поиск по панели" placeholder="Поиск"></label></div></header>
+<div class="panel-shell"><nav class="nav panel-navigation" aria-label="Разделы панели"><a href="#overview" data-action="nav" data-id="overview"><svg class="panel-nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M9 11h12"/></svg>Обзор</a><a href="#projects" data-action="nav" data-id="projects"><svg class="panel-nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M6 21V7l8-4v18M14 10h4v11M9 10h2m-2 4h2m-2 4h2"/></svg>Проекты</a><a href="#tasks" data-action="nav" data-id="tasks"><svg class="panel-nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 6 1.5 1.5L7 5m-4 7 1.5 1.5L7 11m-4 7 1.5 1.5L7 17M11 6h10m-10 6h10m-10 6h10"/></svg>Поручения</a><a href="#decisions" data-action="nav" data-id="decisions"><svg class="panel-nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-6-6 6 6-6 6"/></svg>Решения</a><a href="#business" data-action="nav" data-id="business"><svg class="panel-nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v17h18M7 16v-4m5 4V8m5 8V5"/></svg>Показатели</a><a href="#meetingTimeline" data-action="nav" data-id="meetingTimeline"><svg class="panel-nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 5h2m4 0h2"/></svg>Встречи</a><a href="#agenda" data-action="nav" data-id="agenda"><svg class="panel-nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8m-8 4h8m-8 4h5"/></svg>Повестка</a><a href="#meetings" data-action="nav" data-id="meetings"><svg class="panel-nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h7l2 2h9v11H3z"/></svg>Источники обзора</a><a href="#journal" data-action="nav" data-id="journal"><svg class="panel-nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M9 6l-6 6 6 6"/></svg>История решений</a></nav><main><div class="head"><div><h1 id="headline" tabindex="-1">Контроль исполнения</h1><p class="subhead" id="subhead"></p></div><div class="profile-control"><span id="monogram" class="monogram">ДА</span><div><label for="profile">Профиль</label><span class="profile-picker" id="profile-value" aria-hidden="true">Д.А.</span><select id="profile"><option value="da">Д.А.</option><option value="daDesk">Ассистент</option></select></div></div></div><div id="view"></div><div id="message" role="status"></div></main></div>
 <dialog id="card" aria-labelledby="dialogtitle"><div class="modal-head"><div><div class="kicker" id="dialogtype"></div><h2 id="dialogtitle"></h2></div><button class="tb-btn icon" data-action="close" id="close" aria-label="Закрыть карточку"><svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><div id="dialogbody" class="dialog-pad"></div></dialog></div>
 <noscript><main class="readonly"><h1>Портфель проектов</h1><details class="sheet"><summary>Готовность нового офиса</summary><p>Болтянский · Приёмка инженерных систем · Есть отклонение</p><p>Приняты 15 из 20 критериев при плане 16. Проверить протокол испытаний вентиляции</p></details><details class="sheet"><summary>Реконструкция учебного корпуса</summary><p>Болтянский · Подготовка к сдаче помещений · По плану</p><p>Готовы 22 помещения при плане 21. Согласовать график сдачи второй очереди</p></details><details class="sheet"><summary>Подготовка спортивного объекта к открытию</summary><p>Радмир Габдуллин · Проверка объектов и служб · По плану</p><p>Готовы 10 из 12 зон, план на дату выполнен. Провести пробный допуск команд на объект</p></details><details class="sheet"><summary>Запуск региональной спортивной программы</summary><p>Радмир Габдуллин · Подключение площадок · Есть отклонение</p><p>Запустились 8 площадок при плане 9. Подтвердить тренера и дату первого занятия</p></details><details class="sheet"><summary>Снижение простоев на производстве</summary><p>Дмитрий Коняев · Проверка эффекта на пилоте · По плану</p><p>22 часа простоя за неделю при плане не больше 24. Проверить простой в неделю смены сырья</p></details><details class="sheet"><summary>Промбезопасность площадок</summary><p>Дмитрий Коняев · Закрытие замечаний · Есть отклонение</p><p>Закрыты 22 из 28 замечаний при плане 24. Подтвердить окно повторного обхода</p></details></main></noscript>
 <script id="dataset" type="application/json">{"asOf":"2026-11-27","dates":["2026-10-28","2026-11-04","2026-11-11","2026-11-18","2026-11-25"],"projects":[{"id":"new-office","name":"Готовность нового офиса","cat":"Капитальное строительство","owner":"Болтянский","stage":"Приёмка инженерных систем","state":"Есть отклонение","metric":"Критерии готовности","unit":"%","target":100,"plan":[35,50,60,70,80],"actual":[35,45,55,65,75],"summary":"Подготовка помещений и инженерных систем к вводу. В чек-листе приёмки 20 критериев","reading":"Приняты 15 из 20 критериев при плане 16","risk":"Приёмка сдвигается на 3 дня","reason":"После регулировки вентиляции нужно повторить стендовые испытания","next":"Проверить протокол испытаний вентиляции","due":"2026-11-26","milestones":[["Готовность помещений","2026-11-18","2026-11-18","done"],["Приёмка инженерных систем","2026-11-24","2026-11-27","forecast"],["Итоговый обход","2026-12-03","2026-12-03","forecast"]],"event":"Согласован повторный прогон вентиляции после регулировки","eventDate":"2026-11-24","role":"Д.А.","short":"Готовность нового офиса","lead":"Проверить протокол испытаний вентиляции","detail":"После регулировки вентиляции нужно повторить стендовые испытания","icon":"panel","question":""},{"id":"training-building","name":"Реконструкция учебного корпуса","cat":"Капитальное строительство","owner":"Болтянский","stage":"Подготовка к сдаче помещений","state":"По плану","metric":"Помещения в готовности","unit":"пом.","target":30,"plan":[5,9,13,17,21],"actual":[4,10,13,18,22],"summary":"Поэтапная реконструкция 30 помещений без остановки занятий в соседнем крыле","reading":"Готовы 22 помещения при плане 21","risk":"На графике сдачи отклонений нет","reason":"Резерв по сроку держится за счёт досрочной сдачи одного помещения","next":"Сдать первое крыло второй очереди","due":"2026-12-03","milestones":[["Первый блок помещений","2026-11-07","2026-11-06","done"],["Готовность 22 помещений","2026-11-26","2026-11-25","done"],["Сдача второй очереди","2026-12-10","2026-12-10","forecast"]],"event":"Вторая очередь переведена на поэтапную сдачу по крыльям","eventDate":"2026-11-21","role":"Д.А.","short":"Реконструкция учебного корпуса","lead":"Сдать первое крыло второй очереди","detail":"Резерв по сроку держится за счёт досрочной сдачи одного помещения","icon":"panel","question":""},{"id":"sports-opening","name":"Подготовка спортивного объекта к открытию","cat":"Спортивная инфраструктура","owner":"Радмир Габдуллин","stage":"Проверка объектов и служб","state":"По плану","metric":"Готовые зоны объекта","unit":"зон","target":12,"plan":[2,4,6,8,10],"actual":[2,4,7,8,10],"summary":"Подготовка 12 зон, проверка доступа и готовности персонала к первому мероприятию","reading":"Готовы 10 из 12 зон, план на дату выполнен","risk":"Есть зависимость от тестового мероприятия","reason":"Остаются проверка входных групп и совместная тренировка служб объекта","next":"Провести пробный допуск команд на объект","due":"2026-11-29","milestones":[["Проверка доступности","2026-11-16","2026-11-17","done"],["Проверка 10 зон","2026-11-25","2026-11-25","done"],["Тестовое мероприятие","2026-12-02","2026-12-02","forecast"]],"event":"Утверждён порядок пробного допуска команд и зрителей","eventDate":"2026-11-23","role":"Д.А.","short":"Подготовка спортивного объекта к открытию","lead":"Провести пробный допуск команд на объект","detail":"Остаются проверка входных групп и совместная тренировка служб объекта","icon":"panel","question":""},{"id":"regional-sport","name":"Запуск региональной спортивной программы","cat":"Региональные программы","owner":"Радмир Габдуллин","stage":"Подключение площадок","state":"Есть отклонение","metric":"Площадки начали занятия","unit":"площ.","target":14,"plan":[1,3,5,7,9],"actual":[1,3,4,6,8],"summary":"Первая волна программы на 14 площадках. Площадка считается запущенной после первого занятия","reading":"Запустились 8 площадок при плане 9","risk":"Одна площадка отстаёт от плана","reason":"С региональным партнёром нужно согласовать расписание и подтвердить тренера","next":"Подтвердить тренера и дату первого занятия","due":"2026-11-27","milestones":[["Первая площадка","2026-10-28","2026-10-28","done"],["Девять площадок","2026-11-25","2026-11-29","forecast"],["Четырнадцать площадок","2026-12-15","2026-12-15","forecast"]],"event":"Площадкам первой волны согласовали единый порядок запуска","eventDate":"2026-11-20","role":"Д.А.","short":"Запуск региональной спортивной программы","lead":"Подтвердить тренера и дату первого занятия","detail":"С региональным партнёром нужно согласовать расписание и подтвердить тренера","icon":"panel","question":""},{"id":"plant-uptime","name":"Снижение простоев на производстве","cat":"Операционная эффективность","owner":"Дмитрий Коняев","stage":"Проверка эффекта на пилоте","state":"По плану","metric":"Незапланированный простой за неделю","unit":"ч","target":18,"lower":true,"plan":[36,33,30,27,24],"actual":[37,33,29,26,22],"summary":"Пилот по незапланированным простоям на одной производственной линии","reading":"22 часа простоя за неделю при плане не больше 24","risk":"Нужно проверить устойчивость результата","reason":"Эффект держится две недели подряд. Следующий замер захватывает смену сырья","next":"Проверить простой в неделю смены сырья","due":"2026-12-02","milestones":[["Замер исходного уровня","2026-10-28","2026-10-28","done"],["Две недели наблюдения","2026-11-25","2026-11-25","done"],["Контрольный замер пилота","2026-12-02","2026-12-02","forecast"]],"event":"Для проверки эффекта добавлена неделя смены сырья","eventDate":"2026-11-25","role":"Д.А.","short":"Снижение простоев на производстве","lead":"Проверить простой в неделю смены сырья","detail":"Эффект держится две недели подряд. Следующий замер захватывает смену сырья","icon":"panel","question":""},{"id":"site-safety","name":"Промбезопасность площадок","cat":"Промышленная безопасность","owner":"Дмитрий Коняев","stage":"Закрытие замечаний","state":"Есть отклонение","metric":"Критичные замечания закрыты","unit":"%","target":100,"plan":[44,55,65,76,86],"actual":[43,54,63,70,79],"summary":"Устранение критичных замечаний, полученных при обходе площадок","reading":"Закрыты 22 из 28 замечаний при плане 24","risk":"Два замечания остались сверх плана","reason":"Проверка после ремонта перенесена из-за окна остановки оборудования","next":"Провести повторный обход площадок","due":"2026-11-30","milestones":[["Первый цикл обходов","2026-11-01","2026-11-01","done"],["Закрытие 24 замечаний","2026-11-25","2026-11-30","forecast"],["Итоговая проверка","2026-12-09","2026-12-09","forecast"]],"event":"Подтверждена очередность повторных обходов после ремонта","eventDate":"2026-11-22","role":"Д.А.","short":"Промбезопасность площадок","lead":"Провести повторный обход площадок","detail":"Проверка после ремонта перенесена из-за окна остановки оборудования","icon":"panel","question":""}],"tasks":[{"id":"task-new-office","projectId":"new-office","role":"Д.А.","name":"Проверить протокол испытаний вентиляции","owner":"Болтянский","result":"Проверить протокол испытаний вентиляции","status":"В работе","deadline":"2026-11-26","due":"2026-11-26","quote":"Проверить протокол испытаний вентиляции","source":"Сценарий проекта"},{"id":"task-training-building","projectId":"training-building","role":"Д.А.","name":"Согласовать график сдачи второй очереди","owner":"Болтянский","result":"Согласовать график сдачи второй очереди","status":"Завершено","deadline":"2026-11-28","due":"2026-11-28","quote":"Согласовать график сдачи второй очереди","source":"Сценарий проекта","completedOn":"2026-11-24"},{"id":"task-sports-opening","projectId":"sports-opening","role":"Д.А.","name":"Провести пробный допуск команд на объект","owner":"Радмир Габдуллин","result":"Провести пробный допуск команд на объект","status":"В работе","deadline":"2026-11-29","due":"2026-11-29","quote":"Провести пробный допуск команд на объект","source":"Сценарий проекта"},{"id":"task-regional-sport","projectId":"regional-sport","role":"Д.А.","name":"Подтвердить тренера и дату первого занятия","owner":"Радмир Габдуллин","result":"Подтвердить тренера и дату первого занятия","status":"В работе","deadline":"2026-11-27","due":"2026-11-27","quote":"Подтвердить тренера и дату первого занятия","source":"Сценарий проекта"},{"id":"task-plant-uptime","projectId":"plant-uptime","role":"Д.А.","name":"Проверить простой в неделю смены сырья","owner":"Дмитрий Коняев","result":"Проверить простой в неделю смены сырья","status":"В работе","deadline":"2026-12-02","due":"2026-12-02","quote":"Проверить простой в неделю смены сырья","source":"Сценарий проекта"},{"id":"task-site-safety","projectId":"site-safety","role":"Д.А.","name":"Подтвердить окно повторного обхода","owner":"Дмитрий Коняев","result":"Подтвердить окно повторного обхода","status":"Завершено","deadline":"2026-11-28","due":"2026-11-28","quote":"Подтвердить окно повторного обхода","source":"Сценарий проекта","completedOn":"2026-11-26"}],"events":[{"date":"2026-11-24","time":"","kind":"Решение","projectId":"new-office","headline":"Согласован повторный прогон вентиляции после регулировки","text":"После регулировки вентиляции нужно повторить стендовые испытания","action":"project","id":"new-office"},{"date":"2026-11-21","time":"","kind":"Решение","projectId":"training-building","headline":"Вторая очередь переведена на поэтапную сдачу по крыльям","text":"Резерв по сроку держится за счёт досрочной сдачи одного помещения","action":"project","id":"training-building"},{"date":"2026-11-23","time":"","kind":"Решение","projectId":"sports-opening","headline":"Утверждён порядок пробного допуска команд и зрителей","text":"Остаются проверка входных групп и совместная тренировка служб объекта","action":"project","id":"sports-opening"},{"date":"2026-11-20","time":"","kind":"Решение","projectId":"regional-sport","headline":"Площадкам первой волны согласовали единый порядок запуска","text":"С региональным партнёром нужно согласовать расписание и подтвердить тренера","action":"project","id":"regional-sport"},{"date":"2026-11-25","time":"","kind":"Решение","projectId":"plant-uptime","headline":"Для проверки эффекта добавлена неделя смены сырья","text":"Эффект держится две недели подряд. Следующий замер захватывает смену сырья","action":"project","id":"plant-uptime"},{"date":"2026-11-22","time":"","kind":"Решение","projectId":"site-safety","headline":"Подтверждена очередность повторных обходов после ремонта","text":"Проверка после ремонта перенесена из-за окна остановки оборудования","action":"project","id":"site-safety"}],"meetings":[],"icons":{"office":"\u003cpath d=\"M3 21h18M5 20V5l10-2v17m0-12h4v12M8 8h1m-1 4h1m-1 4h1m3-9h.3m-.3 4h.3m-.3 4h.3\"/>","water":"\u003cpath d=\"M2 9q3-4 6 0t6 0 6 0m-18 5q3-4 6 0t6 0 6 0m-18 5q3-4 6 0t6 0 6 0\"/>","park":"\u003cpath d=\"m4 14 5-8 5 8zm5 0v6m4-9 4-7 5 9h-5m0 0v6M3 21h19\"/>","region":"\u003cpath d=\"m2 6 6-3 8 3 6-3v15l-6 3-8-3-6 3zm6-3v15m8-12v15\"/>","sport":"\u003crect x=\"3\" y=\"5\" rx=\"2\" width=\"18\" height=\"14\"/>\u003cpath d=\"M12 5v14m-9-9h3v4H3m18-4h-3v4h3\"/>","panel":"\u003cpath d=\"M3 5h18v14H3zm6 0v14m0-8h12\"/>","sun":"\u003cpath d=\"M20 15A8.5 8.5 0 0 1 9 4a8.5 8.5 0 1 0 11 11Z\"/>","search":"\u003ccircle cx=\"10\" cy=\"10\" r=\"6.5\"/>\u003cpath d=\"m15 15 6 6\"/>","arrow":"\u003cpath d=\"M4 12h15m-5-5 5 5-5 5\"/>","clock":"\u003ccircle cx=\"12\" cy=\"12\" r=\"9\"/>\u003cpath d=\"M12 6v6l4 2\"/>","close":"\u003cpath d=\"m6 6 12 12M18 6 6 18\"/>","back":"\u003cpath d=\"m12 5-7 7 7 7M5 12h14\"/>"}}</script><script>
@@ -3330,10 +3438,6 @@ function ownerExecution(){
  return profileId==='da'?'<div class="owner-execution">'+tasksChart()+'</div>':'';
 }
 
-const marketNavIcons={overview:'panel',projects:'office',tasks:'clock',decisions:'arrow',
- business:'panel',meetingTimeline:'clock',agenda:'clock',meetings:'office',journal:'back'};
-function marketIcon(name,css=''){return '<span class="'+css+'" aria-hidden="true">'+icon(name)+'</span>'}
-function isMarketOverview(){return !query && view==='overview' && profileId!=='team'}
 function marketHero(rows){
  const ticks=Array.from({length:29},(_,i)=>'<i style="--tick:'+i+'" class="is-filled"></i>').join('');
  return '<section class="ms-hero" aria-labelledby="ms-portfolio-title">'+
@@ -3347,12 +3451,14 @@ function marketOverview(rows,active){
  const remainingTasks=queue.replace(indicator,'');
  const decorated=indicator.replace(/(data-tone="(done|ontime|late)">)(?=<b>)/g,(_,opening,tone)=>opening+
    '<span class="ms-kpi-icon" aria-hidden="true">'+(tone==='ontime'?icon('clock'):'')+'</span>');
- return '<div class="ms-overview"><div class="ms-overview-top">'+marketHero(rows)+
-   '<section class="ms-task-kpis">'+decorated+'</section>'+overviewQuestions(3)+'</div>'+
-   '<div class="ms-work"><div class="ms-overview-tasks">'+remainingTasks+'</div>'+
+ return '<div class="ms-overview"><div class="ms-overview-main"><div class="ms-overview-top">'+marketHero(rows)+
+   '<section class="ms-task-kpis">'+decorated+'</section></div>'+
    '<section class="ms-portfolio" aria-labelledby="ms-portfolio-title">'+register(rows,'')+'</section></div>'+
+   '<div class="ms-overview-side">'+overviewQuestions(3)+
+   '<div class="ms-overview-tasks">'+remainingTasks+'</div></div>'+
    overviewMeasures()+'</div>';
 }
+
 function classicOverview(){
  if(profileId==='team') return staffOverview();
  const rows=projects.filter(people), active=taskStats().open;
@@ -3623,9 +3729,7 @@ function meetingTimeline() {
     '<header class="ml-head"><div><h2 id="ml-title">'+esc(meeting.title)+'</h2><p>'+
     esc(meeting.people)+' · '+esc(meeting.location)+'</p></div><div class="ml-time"><time datetime="'+esc(meeting.iso)+'">'+
     esc(meeting.date)+'</time><span>'+esc(meeting.time)+'</span></div></header>'+
-    '<div class="ml-nav"><div role="group" aria-label="Перейти к разделу встречи">'+
-    ['История','Бриф','Итоги'].map((text,index)=>'<button type="button" data-action="timelineJump" data-id="'+
-      ['history','brief','outcome'][index]+'">'+text+'</button>').join('')+'</div>'+projectLink+'</div>'+
+    '<div class="ml-nav">'+projectLink+'</div>'+
     '<div class="ml-due"><div><small>Открытое поручение</small><p>'+esc(outcome.action)+'</p></div>'+
     '<strong>До '+esc(outcome.due)+'</strong></div>'+
     '<div class="ml-axis">'+
@@ -3652,12 +3756,6 @@ function handleTimelineAction(action,id) {
     timelineMeetingId=id;
     render();
     $('[data-action="timelineMeeting"][aria-pressed="true"]')?.focus({preventScroll:true});
-    return true;
-  }
-  if(action==="timelineJump" && ["history","brief","outcome"].includes(id)) {
-    const section=$('[data-meeting-section="'+id+'"]');
-    section?.focus({preventScroll:true});
-    section?.scrollIntoView({block:"start"});
     return true;
   }
   return false;
@@ -3718,16 +3816,11 @@ function render(){
  $('#headline').textContent=query?'Поиск по панели':view==='overview'?profiles[profileId].title:labels[view];
  document.body.dataset.detail=String(!query && view==='detail');
  $('#subhead').textContent=view==='overview'?profiles[profileId].subtitle:'';
- document.documentElement.dataset.theme=state.theme;
  document.querySelectorAll('[data-role]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.role===role)));
  document.querySelectorAll('.nav [data-action="nav"]').forEach(b=>{b.classList.toggle('active',b.dataset.id===view||(view==='detail'&&b.dataset.id==='projects'));if(b.dataset.id===view||(view==='detail'&&b.dataset.id==='projects'))b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
  const rows=chosen();
  let body=query?searchPanel():({overview,detail:demoProjectView,projects:projectView,tasks:taskView,decisions:strategyView,business:businessView,meetingTimeline,meetings:meetingView,agenda:agendaView,journal:businessFeed})[view]();
  $('#view').innerHTML=body;opsMount();
- document.body.dataset.marketOverview=String(isMarketOverview());
- document.querySelectorAll('.nav>a').forEach(link=>{
-   if(!link.querySelector('.ms-nav-icon'))link.insertAdjacentHTML('afterbegin',marketIcon(marketNavIcons[link.dataset.id]||'panel','ms-nav-icon'));
- });
  fillProjectOptions($('#issue-form'));fillTaskProjects($('#new-task'));
 }
 function nav(id, keepDemoScope=false){
@@ -3889,7 +3982,6 @@ document.addEventListener('click',e=>{
  if(a==='project'){openDemoProject(id);return}
  if(['task','history'].includes(a)){openCard(a,id);return}
  if(a==='close'){if($('#card').open)$('#card').close();return}
- if(a==='theme'){state.theme=state.theme==='light'?'dark':'light';save({theme:true});render();return}
  if(a==='print'){window.print();return}
  if(a==='toggleAgenda'){const has=state.agenda.includes(id);state.agenda=has?state.agenda.filter(x=>x!==id):[...state.agenda,id];save({agenda:{id,add:!has}});b.textContent=has?'Добавить в повестку':'Убрать из повестки';$('#cardMessage').textContent=(has?'Убрано из повестки':'Добавлено в повестку')+(available?'':' · Только до закрытия страницы');render()}
 });
